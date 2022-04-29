@@ -1,6 +1,8 @@
 import streamlit as st
 import pickle
 import numpy as np
+import utils.transport
+import utils.session
 pickle_in = open('CFD.pkl', 'rb')
 classifier = pickle.load(pickle_in)
 
